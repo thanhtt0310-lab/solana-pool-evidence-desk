@@ -2,7 +2,7 @@
 
 A reusable Solana research tool that resolves an exact token mint across pools before displaying a price. It catches quote-side mistakes, same-symbol/different-mint collisions, missing evidence and false freshness assumptions.
 
-Built from scratch on 2 December 2026 as an AI-assisted candidate for Long Tail's **Analytics, Data & Media** track. The working app and an 86-second demo are public. The genuine human Superteam entry profile is still pending; no contest submission or prize is claimed.
+Built from scratch on 2 December 2026 with AI assistance and submitted to Long Tail's **Analytics, Data & Media** track on 3 December 2026 (Vietnam time). The working app and an 86-second demo are public. No prize has been awarded or paid.
 
 ## Run
 
@@ -65,4 +65,4 @@ These captures show the actual app. The examples are explicitly synthetic and do
 
 ## Entry status
 
-Watch the [86-second product demo on X](https://x.com/0310t3/status/2128170215007780950). This is a working candidate, **not yet submitted**; the genuine human Superteam login/profile is pending. Team X handle: **[@0310t3](https://x.com/0310t3)**. Human entry and any award-verification requirements must be completed truthfully by the operator.
+Watch the [86-second product demo on X](https://x.com/0310t3/status/2128170215007780950). **Submitted on 3 December 2026 (Vietnam time)** to the Analytics, Data & Media track; the official Superteam UI confirmed receipt. Judging and any award/payment remain pending. Team X handle: **[@0310t3](https://x.com/0310t3)**.
