@@ -2,7 +2,7 @@
 
 A reusable Solana research tool that resolves an exact token mint across pools before displaying a price. It catches quote-side mistakes, same-symbol/different-mint collisions, missing evidence and false freshness assumptions.
 
-Built from scratch on 2 December 2026 as an AI-assisted candidate for Long Tail's **Analytics, Data & Media** track. No submission or prize is claimed. The human entry profile, required public video, and verified CoinGecko-key integration are still prerequisites to a complete application.
+Built from scratch on 2 December 2026 as an AI-assisted candidate for Long Tail's **Analytics, Data & Media** track. The working app and an 86-second demo are public. The genuine human Superteam entry profile is still pending; no contest submission or prize is claimed.
 
 ## Run
 
@@ -34,7 +34,7 @@ The **live-tested default** is the anonymous GeckoTerminal onchain API, operated
 
 An optional **CoinGecko Demo/Pro adapter** uses the same onchain response schema through the official CoinGecko API. It keeps your key in a loopback-only server process, away from the browser. To run it, set `COINGECKO_API_KEY` privately and `COINGECKO_PLAN` to `demo` or `pro`, then restart `node serve.mjs`. These settings are documented in `.env.example`; the server does not automatically read or publish `.env` files.
 
-**Verification boundary:** no actual CoinGecko key has been supplied for this candidate, so keyed live operation has not yet been demonstrated. Provider ownership and shared terms alone do not prove that a GeckoTerminal-only entry satisfies the contest's CoinGecko API criterion. A successful authorized keyed run or explicit organizer confirmation is needed before claiming that qualification.
+**Verification boundary:** the live demo uses the anonymous GeckoTerminal API. The optional direct CoinGecko Demo/Pro adapter is implemented, but no actual CoinGecko key has been supplied, so keyed live operation has not been demonstrated.
 
 ## How Solana is used
 
@@ -65,4 +65,4 @@ These captures show the actual app. The examples are explicitly synthetic and do
 
 ## Entry status
 
-This is a working candidate, **not a submitted or fully qualified contest entry**. A public demo video under three minutes, verified CoinGecko-key operation or organizer confirmation, and the genuine human entry profile remain to be completed. Team X handle: **[@0310t3](https://x.com/0310t3)**. Human entry and any award-verification requirements must be completed truthfully by the operator.
+Watch the [86-second product demo on X](https://x.com/0310t3/status/2128170215007780950). This is a working candidate, **not yet submitted**; the genuine human Superteam login/profile is pending. Team X handle: **[@0310t3](https://x.com/0310t3)**. Human entry and any award-verification requirements must be completed truthfully by the operator.
